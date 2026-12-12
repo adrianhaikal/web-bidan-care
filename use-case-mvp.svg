@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+  <rect width="1000" height="700" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text x="50" y="42" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#111">DIAGRAM USE CASE — MVP SISTEM KEBIDANAN</text>
+
+  <rect x="170" y="70" width="660" height="570" rx="0" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text x="500" y="96" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#111">Sistem Informasi Dokumentasi &amp; Asuhan Kebidanan</text>
+
+  <g font-family="Arial,sans-serif" fill="#111" stroke="#111">
+    <circle cx="70" cy="178" r="28" fill="#fff" stroke-width="2"/>
+    <line x1="70" y1="206" x2="70" y2="272" stroke-width="2"/>
+    <line x1="40" y1="230" x2="100" y2="230" stroke-width="2"/>
+    <line x1="70" y1="272" x2="48" y2="316" stroke-width="2"/>
+    <line x1="70" y1="272" x2="92" y2="316" stroke-width="2"/>
+    <text x="70" y="346" text-anchor="middle" font-size="14" font-weight="700">Admin Faskes</text>
+
+    <circle cx="930" cy="178" r="28" fill="#fff" stroke-width="2"/>
+    <line x1="930" y1="206" x2="930" y2="272" stroke-width="2"/>
+    <line x1="900" y1="230" x2="960" y2="230" stroke-width="2"/>
+    <line x1="930" y1="272" x2="908" y2="316" stroke-width="2"/>
+    <line x1="930" y1="272" x2="952" y2="316" stroke-width="2"/>
+    <text x="930" y="346" text-anchor="middle" font-size="14" font-weight="700">Bidan / Nakes</text>
+  </g>
+
+  <g font-family="Arial,sans-serif" font-size="13" fill="#111" stroke="#111" stroke-width="1.5">
+    <ellipse cx="310" cy="180" rx="112" ry="42" fill="#fff"/>
+    <text x="310" y="176" text-anchor="middle">UC-01a. Kelola Akun</text>
+    <text x="310" y="194" text-anchor="middle">Petugas</text>
+
+    <ellipse cx="310" cy="300" rx="112" ry="42" fill="#fff"/>
+    <text x="310" y="296" text-anchor="middle">UC-01b. Registrasi &amp; Kelola</text>
+    <text x="310" y="314" text-anchor="middle">Data Ibu &amp; Bayi</text>
+
+    <ellipse cx="625" cy="190" rx="112" ry="42" fill="#fff"/>
+    <text x="625" y="186" text-anchor="middle">UC-02. Pencatatan SOAP</text>
+    <text x="625" y="204" text-anchor="middle">Kolaboratif</text>
+
+    <ellipse cx="625" cy="320" rx="112" ry="42" fill="#fff"/>
+    <text x="625" y="316" text-anchor="middle">UC-03. Checklist</text>
+    <text x="625" y="334" text-anchor="middle">Persalinan &amp; Kelahiran</text>
+
+    <ellipse cx="625" cy="450" rx="112" ry="42" fill="#fff"/>
+    <text x="625" y="446" text-anchor="middle">UC-04. Ekspor Laporan</text>
+    <text x="625" y="464" text-anchor="middle">SOAP / COC PDF</text>
+
+    <ellipse cx="310" cy="450" rx="112" ry="42" fill="#fff"/>
+    <text x="310" y="446" text-anchor="middle">UC-01c. Pantau Kelengkapan</text>
+    <text x="310" y="464" text-anchor="middle">Berkas Kelahiran</text>
+  </g>
+
+  <g fill="none" stroke="#111" stroke-width="2">
+    <line x1="98" y1="210" x2="198" y2="180"/>
+    <line x1="98" y1="220" x2="198" y2="300"/>
+    <line x1="98" y1="240" x2="198" y2="450"/>
+    <line x1="902" y1="210" x2="737" y2="190"/>
+    <line x1="902" y1="220" x2="737" y2="320"/>
+    <line x1="902" y1="240" x2="737" y2="450"/>
+    <line x1="902" y1="220" x2="422" y2="300"/>
+  </g>
+
+  <g font-family="Arial,sans-serif" font-size="11" fill="#666" stroke="#666">
+    <text x="170" y="560">Catatan:</text>
+    <text x="170" y="580">• Admin mengelola akun dan data registrasi pasien.</text>
+    <text x="170" y="600">• Bidan/Nakes mengakses halaman pasien bersama untuk mencatat SOAP dan kelahiran.</text>
+    <text x="170" y="620">• Setiap catatan menyimpan identitas petugas dan timestamp.</text>
+  </g>
+</svg>
